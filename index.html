@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Siempre en claro: evita que el modo oscuro del navegador (ej. Chrome en Android) cambie los colores -->
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f8f1e4">
 <title>Soy Lion · Cositas para amantes de los gatitos</title>
 <meta name="description" content="Soy Lion: cositas hermosas para amantes de los gatitos. Venta online desde Corrientes Capital, con envíos a todo el país.">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -11,6 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
+    color-scheme: only light;
     /* Papel y tinta, tintados hacia el naranja del logo */
     --paper:      oklch(97.5% 0.018 85);
     --paper-2:    oklch(94% 0.035 82);
@@ -104,12 +108,12 @@
   .hero-art{position:relative;justify-self:center;width:min(100%,380px)}
   .hero-art .wash.w1{width:120%;left:-14%;top:-8%;aspect-ratio:1}
   .photo{
-    position:relative;z-index:1;background:var(--paper);padding:14px 14px 58px;
+    position:relative;z-index:1;background:var(--paper);padding:14px 14px 14px;
     box-shadow:0 1px 2px oklch(27% 0.03 55 / .12),0 18px 40px -16px oklch(27% 0.05 55 / .35);
     transform:rotate(2.5deg);
   }
   .photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--paper-2)}
-  .photo figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--hand);font-size:1.3rem;color:var(--ink-soft)}
+  .photo figcaption{margin-top:12px;text-align:center;font-family:var(--hand);font-size:1.3rem;line-height:1.2;color:var(--ink-soft);text-wrap:balance}
   .tape{position:absolute;z-index:2;width:110px;height:32px;background:oklch(82% 0.1 355 / .72);top:-14px;left:50%;translate:-50% 0;rotate:-5deg;
     mask:linear-gradient(90deg,transparent 0 3px,#000 3px calc(100% - 3px),transparent 0),repeating-linear-gradient(0deg,#000 0 3px,transparent 3px 5px);}
   .seal{
@@ -206,9 +210,9 @@
   /* nosotros */
   .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
   .polaroids{position:relative;min-height:480px}
-  .polaroids .photo{position:absolute;width:60%;padding:12px 12px 50px}
+  .polaroids .photo{position:absolute;width:60%;padding:12px 12px 12px}
   .polaroids .photo img{aspect-ratio:1}
-  .polaroids .p1{left:0;top:10px;transform:rotate(-6deg)}
+  .polaroids .p1{left:0;top:10px;transform:rotate(-6deg);z-index:2}
   .polaroids .p2{right:0;top:120px;transform:rotate(5deg)}
   .polaroids .wash{width:90%;aspect-ratio:1;left:5%;top:5%}
   .about h2{margin:.4rem 0 1.4rem;max-width:14ch}
@@ -312,7 +316,7 @@
     .step{display:grid;grid-template-columns:96px 1fr;column-gap:20px}
     .how .peeker{width:110px}
     .step .n{grid-row:span 2;margin:0}
-    .polaroids{min-height:400px;max-width:460px;width:100%;margin-inline:auto}
+    .polaroids{min-height:440px;max-width:460px;width:100%;margin-inline:auto}
   }
   @media (max-width:560px){
     .tag{flex-basis:100%;max-width:none}
